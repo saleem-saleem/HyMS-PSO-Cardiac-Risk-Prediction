@@ -1,4 +1,4 @@
-# HyMS-PSO — code for the revised manuscript (IBMED-D-26-00895)
+# HyMS-PSO — 
 
 This folder holds the complete code of the submitted analysis (see `README_original.txt`) and every script added in the revision.
 
