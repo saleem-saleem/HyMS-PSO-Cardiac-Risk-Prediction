@@ -1,4 +1,4 @@
-# HyMS-PSO — 
+# HyMS-PSO
 
 This folder holds the complete code of the submitted analysis (see `README_original.txt`) and every script added in the revision.
 
@@ -19,6 +19,6 @@ Python 3.10+, numpy, pandas, scipy, scikit-learn, imbalanced-learn, xgboost, sha
 | `rev_surv.py` | Survival analysis: fixed and nested signature, bootstrap CIs, PH tests, calibration |
 | `rev_analysis.py` | Dataset-level Friedman / Iman–Davenport / Nemenyi, RM-ANOVA, Wilcoxon–Holm, Nadeau–Bengio tests |
 | `rev_numbers.py`, `rev_misc.py`, `build_numbers.py`, `build_text.py` | Numbers and text for the revised tables |
-| `rev_edit.py`, `rev_figs_insert.py`, `build_response.py`, `build_response.js` | Revised manuscript (yellow highlights) and response letter |
+
 
 Seeds are fixed for every split, search and model (split seed = run number). Re-running `rev_run.py` reproduces the dataset means of the submitted analysis exactly for every re-run dataset.
